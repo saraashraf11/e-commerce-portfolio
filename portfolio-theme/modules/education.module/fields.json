@@ -1,0 +1,50 @@
+[
+  {
+    "id": "projects_title",
+    "name": "projects_title",
+    "label": "Section Title",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "Education"
+  },
+  {
+    "id": "project_group",
+    "name": "project_group",
+    "label": "Education Entries",
+    "required": false,
+    "locked": false,
+    "type": "group",
+    "occurrence": {
+      "min": 1,
+      "max": null,
+      "default": 1
+    },
+    "children": [
+      {
+        "id": "project_title",
+        "name": "project_title",
+        "label": "Degree / Institution",
+        "required": false,
+        "locked": false,
+        "type": "text",
+        "default": "Degree"
+      },
+      {
+        "id": "project_description",
+        "name": "project_description",
+        "label": "Details",
+        "required": false,
+        "locked": false,
+        "type": "richtext",
+        "default": "<p>Details</p>"
+      }
+    ],
+    "default": [
+      {
+        "project_title": "Faculty of Computer Science and Artificial Intelligence",
+        "project_description": "<p>Fayoum University</p>"
+      }
+    ]
+  }
+]

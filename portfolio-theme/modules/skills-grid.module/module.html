@@ -1,0 +1,32 @@
+<div class="skills-grid-section" id="skills">
+  <div class="skills-container">
+    {% if module.skills_title %}
+      <h2 class="skills-title">{{ module.skills_title }}</h2>
+    {% endif %}
+    
+    <div class="skills-categories">
+      {% for category in module.skill_categories %}
+        <div class="skill-category">
+          <h3 class="category-title">{{ category.category_name }}</h3>
+          <div class="skills-grid">
+            {% for item in category.skills %}
+              <div class="skill-item">
+                {% if item.skill_name %}
+                  <h4 class="skill-name">{{ item.skill_name }}</h4>
+                {% endif %}
+                
+                {% if item.proficiency %}
+                  <div class="skill-progress-container">
+                    <div class="skill-progress-bar" style="width: {{ item.proficiency }}%;">
+                      <span class="skill-percentage">{{ item.proficiency }}%</span>
+                    </div>
+                  </div>
+                {% endif %}
+              </div>
+            {% endfor %}
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>

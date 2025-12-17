@@ -1,0 +1,47 @@
+<div class="project-cards-section" id="projects">
+  <div class="projects-container">
+    {% if module.projects_title %}
+      <h2 class="projects-title">{{ module.projects_title }}</h2>
+    {% endif %}
+    
+    <div class="projects-grid">
+      {% for item in module.project_group %}
+        <div class="project-card">
+          {% if item.project_image.src %}
+            <div class="project-image">
+              <img src="{{ item.project_image.src }}" alt="{{ item.project_image.alt }}" />
+            </div>
+          {% endif %}
+          
+          <div class="project-content">
+            {% if item.project_title %}
+              <h3 class="project-title">{{ item.project_title }}</h3>
+            {% endif %}
+            
+            {% if item.project_description %}
+              <div class="project-description">
+                {{ item.project_description }}
+              </div>
+            {% endif %}
+            
+            {% if item.technologies %}
+              <div class="project-tags">
+                {% for tech in item.technologies|split(',') %}
+                  <span class="project-tag">{{ tech|trim }}</span>
+                {% endfor %}
+              </div>
+            {% endif %}
+            
+            {% if item.project_url %}
+              <div class="project-link">
+                <a href="{{ item.project_url }}" target="_blank" class="btn btn-secondary">
+                  View Project
+                </a>
+              </div>
+            {% endif %}
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>

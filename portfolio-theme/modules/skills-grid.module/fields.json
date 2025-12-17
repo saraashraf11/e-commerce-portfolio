@@ -1,0 +1,126 @@
+[
+  {
+    "id": "skills_title",
+    "name": "skills_title",
+    "label": "Section Title",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "Skills"
+  },
+  {
+    "id": "skill_categories",
+    "name": "skill_categories",
+    "label": "Skill Categories",
+    "required": false,
+    "locked": false,
+    "type": "group",
+    "occurrence": {
+      "min": 1,
+      "max": null,
+      "default": 1
+    },
+    "children": [
+      {
+        "id": "category_name",
+        "name": "category_name",
+        "label": "Category Name",
+        "required": true,
+        "locked": false,
+        "type": "text",
+        "default": "Category"
+      },
+      {
+        "id": "skills",
+        "name": "skills",
+        "label": "Skills in Category",
+        "required": false,
+        "locked": false,
+        "type": "group",
+        "occurrence": {
+          "min": 1,
+          "max": null,
+          "default": 3
+        },
+        "children": [
+          {
+            "id": "skill_name",
+            "name": "skill_name",
+            "label": "Skill Name",
+            "required": true,
+            "locked": false,
+            "type": "text",
+            "default": "Skill"
+          },
+          {
+            "id": "proficiency",
+            "name": "proficiency",
+            "label": "Proficiency (%)",
+            "required": false,
+            "locked": false,
+            "type": "number",
+            "display": "slider",
+            "min": 0,
+            "max": 100,
+            "default": 80
+          }
+        ]
+      }
+    ],
+    "default": [
+      {
+        "category_name": "Programming Languages",
+        "skills": [
+          { "skill_name": "Kotlin", "proficiency": 90 },
+          { "skill_name": "Java", "proficiency": 85 },
+          { "skill_name": "Dart", "proficiency": 80 },
+          { "skill_name": "Python", "proficiency": 70 },
+          { "skill_name": "C++", "proficiency": 60 }
+        ]
+      },
+      {
+        "category_name": "Android Development",
+        "skills": [
+          { "skill_name": "Jetpack Compose", "proficiency": 85 },
+          { "skill_name": "Retrofit", "proficiency": 90 },
+          { "skill_name": "Room", "proficiency": 85 },
+          { "skill_name": "Paging 3", "proficiency": 75 },
+          { "skill_name": "MVVM", "proficiency": 90 },
+          { "skill_name": "Coroutines", "proficiency": 85 },
+          { "skill_name": "CI/CD", "proficiency": 70 }
+        ]
+      },
+      {
+        "category_name": "Tools",
+        "skills": [
+          { "skill_name": "Android Studio", "proficiency": 95 },
+          { "skill_name": "Git/GitHub", "proficiency": 90 },
+          { "skill_name": "Firebase", "proficiency": 85 },
+          { "skill_name": "Figma", "proficiency": 75 },
+          { "skill_name": "IntelliJ", "proficiency": 85 },
+          { "skill_name": "VS Code", "proficiency": 80 }
+        ]
+      },
+      {
+        "category_name": "Core Concepts",
+        "skills": [
+          { "skill_name": "OOP", "proficiency": 90 },
+          { "skill_name": "Data Structures", "proficiency": 80 },
+          { "skill_name": "Algorithms", "proficiency": 80 },
+          { "skill_name": "Clean Code", "proficiency": 90 },
+          { "skill_name": "SOLID", "proficiency": 85 }
+        ]
+      },
+      {
+        "category_name": "Soft Skills",
+        "skills": [
+          { "skill_name": "Agile", "proficiency": 85 },
+          { "skill_name": "Leadership", "proficiency": 80 },
+          { "skill_name": "Communication", "proficiency": 90 },
+          { "skill_name": "Teamwork", "proficiency": 95 },
+          { "skill_name": "Problem Solving", "proficiency": 90 }
+        ]
+      }
+    ]
+  }
+]

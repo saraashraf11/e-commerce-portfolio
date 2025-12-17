@@ -1,0 +1,82 @@
+[
+  {
+    "id": "hero_image",
+    "name": "hero_image",
+    "label": "Hero Image",
+    "required": false,
+    "locked": false,
+    "type": "image",
+    "default": {
+      "src": "",
+      "alt": "Hero image"
+    }
+  },
+  {
+    "id": "headline",
+    "name": "headline",
+    "label": "Headline",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "Sara Ashraf Abdel Moniem - Android / Mobile App Developer"
+  },
+  {
+    "id": "bio",
+    "name": "bio",
+    "label": "Bio/Sub-headline",
+    "required": false,
+    "locked": false,
+    "type": "richtext",
+    "default": "<p>Motivated Mobile App Developer experienced in Android and Flutter development, with strong skills in Kotlin, Java, and Dart. I emphasize clean architecture, performance, user experience, and involvement in the full app development lifecycle.</p>"
+  },
+  {
+    "id": "cta_link",
+    "name": "cta_link",
+    "label": "Call to Action Button",
+    "required": false,
+    "locked": false,
+    "type": "link",
+    "default": {
+      "url": {
+        "href": "#contact",
+        "type": "EXTERNAL"
+      },
+      "open_in_new_tab": false,
+      "no_follow": false
+    }
+  },
+  {
+    "id": "cta_text",
+    "name": "cta_text",
+    "label": "Button Text",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "Get In Touch"
+  },
+  {
+    "id": "secondary_cta_link",
+    "name": "secondary_cta_link",
+    "label": "Secondary Button Link",
+    "required": false,
+    "locked": false,
+    "type": "link",
+    "default": {
+      "url": {
+        "href": "#projects",
+        "type": "EXTERNAL"
+      },
+      "open_in_new_tab": false,
+      "no_follow": false
+    }
+  },
+  {
+    "id": "secondary_cta_text",
+    "name": "secondary_cta_text",
+    "label": "Secondary Button Text",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "View Work"
+  }
+]

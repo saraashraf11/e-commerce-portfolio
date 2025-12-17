@@ -1,0 +1,84 @@
+[
+  {
+    "id": "contact_title",
+    "name": "contact_title",
+    "label": "Section Title",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "Get In Touch"
+  },
+  {
+    "id": "contact_details",
+    "name": "contact_details",
+    "label": "Contact Details",
+    "required": false,
+    "locked": false,
+    "type": "richtext",
+    "default": "<p>Email: sa3858@fayyoum.edu.eg<br/>Phone: +20 112 290 4841<br/>Location: Fayoum, Egypt</p>"
+  },
+  {
+    "id": "availability_status",
+    "name": "availability_status",
+    "label": "Availability Status",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "Available for freelance work"
+  },
+  {
+    "id": "social_links",
+    "name": "social_links",
+    "label": "Social Media Links",
+    "required": false,
+    "locked": false,
+    "type": "group",
+    "occurrence": {
+      "min": 1,
+      "max": null,
+      "default": 3
+    },
+    "children": [
+      {
+        "id": "platform_name",
+        "name": "platform_name",
+        "label": "Platform Name",
+        "required": false,
+        "locked": false,
+        "type": "text",
+        "default": "LinkedIn"
+      },
+      {
+        "id": "platform_url",
+        "name": "platform_url",
+        "label": "Profile URL",
+        "required": false,
+        "locked": false,
+        "type": "text",
+        "default": ""
+      },
+      {
+        "id": "platform_icon",
+        "name": "platform_icon",
+        "label": "Icon (optional)",
+        "required": false,
+        "locked": false,
+        "type": "image",
+        "default": {
+          "src": "",
+          "alt": "Social icon"
+        }
+      }
+    ],
+    "default": [
+      {
+        "platform_name": "LinkedIn",
+        "platform_url": "https://www.linkedin.com/in/sara-ashraf-abdelmoniem"
+      },
+      {
+        "platform_name": "GitHub",
+        "platform_url": "https://github.com/saraashraf11"
+      }
+    ]
+  }
+]

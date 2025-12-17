@@ -1,0 +1,58 @@
+[
+  {
+    "id": "projects_title",
+    "name": "projects_title",
+    "label": "Section Title",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "Volunteering"
+  },
+  {
+    "id": "project_group",
+    "name": "project_group",
+    "label": "Volunteering Entries",
+    "required": false,
+    "locked": false,
+    "type": "group",
+    "occurrence": {
+      "min": 1,
+      "max": null,
+      "default": 3
+    },
+    "children": [
+      {
+        "id": "project_title",
+        "name": "project_title",
+        "label": "Role / Organization",
+        "required": false,
+        "locked": false,
+        "type": "text",
+        "default": "Role"
+      },
+      {
+        "id": "project_description",
+        "name": "project_description",
+        "label": "Details",
+        "required": false,
+        "locked": false,
+        "type": "richtext",
+        "default": "<p>Details</p>"
+      }
+    ],
+    "default": [
+      {
+        "project_title": "Android Lead – GDSC Fayoum University",
+        "project_description": "<p>Leading the Android development community.</p>"
+      },
+      {
+        "project_title": "IEEE Fayoum Student Branch",
+        "project_description": "<p>Embedded Systems Committee.</p>"
+      },
+      {
+        "project_title": "Enactus & Agora Speakers",
+        "project_description": "<p>Leadership & HR roles.</p>"
+      }
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "projects_title",
+    "name": "projects_title",
+    "label": "Section Title",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "Experience"
+  },
+  {
+    "id": "project_group",
+    "name": "project_group",
+    "label": "Experiences",
+    "required": false,
+    "locked": false,
+    "type": "group",
+    "occurrence": {
+      "min": 1,
+      "max": null,
+      "default": 3
+    },
+    "children": [
+      {
+        "id": "project_image",
+        "name": "project_image",
+        "label": "Company Logo (Optional)",
+        "required": false,
+        "locked": false,
+        "type": "image",
+        "default": {
+          "src": "",
+          "alt": "Company Logo"
+        }
+      },
+      {
+        "id": "project_title",
+        "name": "project_title",
+        "label": "Job Title & Company",
+        "required": false,
+        "locked": false,
+        "type": "text",
+        "default": "Job Title"
+      },
+      {
+        "id": "project_description",
+        "name": "project_description",
+        "label": "Description",
+        "required": false,
+        "locked": false,
+        "type": "richtext",
+        "default": "<p>Description of role.</p>"
+      },
+      {
+        "id": "technologies",
+        "name": "technologies",
+        "label": "Skills Used",
+        "required": false,
+        "locked": false,
+        "type": "text",
+        "default": ""
+      }
+    ],
+    "default": [
+      {
+        "project_title": "Android Developer – The Chance",
+        "project_description": "<p>Focus on Kotlin, Jetpack Compose, MVVM, Clean Architecture, Room, Navigation, Koin/Hilt, Coroutines, Flow, API integration, Firebase, unit testing, Git, Agile, and teamwork.</p>",
+        "technologies": "Kotlin, Jetpack Compose, MVVM, Clean Architecture"
+      },
+      {
+        "project_title": "Programming Instructor – iLearn Academy",
+        "project_description": "<p>Highlight teaching programming fundamentals, mentoring students, delivering hands-on projects, and improving problem-solving and collaboration skills.</p>",
+        "technologies": "Teaching, Mentoring, Problem Solving"
+      },
+      {
+        "project_title": "Mobile App Development Trainee – Digital Egypt Pioneers Initiative (DEPI)",
+        "project_description": "<p>Mention learning Java, Kotlin, Dart, Android architecture patterns, clean coding practices, and soft skills.</p>",
+        "technologies": "Java, Kotlin, Dart, Android"
+      }
+    ]
+  }
+]

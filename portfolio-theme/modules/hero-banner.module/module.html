@@ -1,0 +1,34 @@
+<div class="hero-banner" id="home">
+  <div class="hero-container">
+    {% if module.hero_image.src %}
+      <div class="hero-image">
+        <img src="{{ module.hero_image.src }}" alt="{{ module.hero_image.alt }}" />
+      </div>
+    {% endif %}
+    
+    <div class="hero-content">
+      {% if module.headline %}
+        <h1 class="hero-headline">{{ module.headline }}</h1>
+      {% endif %}
+      
+      {% if module.bio %}
+        <div class="hero-bio">
+          {{ module.bio }}
+        </div>
+      {% endif %}
+      
+      {% if module.cta_link.url.href %}
+        <div class="hero-cta">
+          <a href="{{ module.cta_link.url.href }}" class="btn btn-primary"{% if module.cta_link.open_in_new_tab %} target="_blank"{% endif %}{% if module.cta_link.no_follow %} rel="nofollow"{% endif %}>
+            {{ module.cta_text }}
+          </a>
+          {% if module.secondary_cta_link.url.href %}
+            <a href="{{ module.secondary_cta_link.url.href }}" class="btn btn-secondary"{% if module.secondary_cta_link.open_in_new_tab %} target="_blank"{% endif %}{% if module.secondary_cta_link.no_follow %} rel="nofollow"{% endif %}>
+              {{ module.secondary_cta_text }}
+            </a>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</div>

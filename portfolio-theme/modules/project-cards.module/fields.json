@@ -1,0 +1,106 @@
+[
+  {
+    "id": "projects_title",
+    "name": "projects_title",
+    "label": "Section Title",
+    "required": false,
+    "locked": false,
+    "type": "text",
+    "default": "My Projects"
+  },
+  {
+    "id": "project_group",
+    "name": "project_group",
+    "label": "Projects",
+    "required": false,
+    "locked": false,
+    "type": "group",
+    "occurrence": {
+      "min": 1,
+      "max": null,
+      "default": 3
+    },
+    "children": [
+      {
+        "id": "project_image",
+        "name": "project_image",
+        "label": "Project Screenshot",
+        "required": false,
+        "locked": false,
+        "type": "image",
+        "default": {
+          "src": "",
+          "alt": "Project screenshot"
+        }
+      },
+      {
+        "id": "project_title",
+        "name": "project_title",
+        "label": "Project Title",
+        "required": false,
+        "locked": false,
+        "type": "text",
+        "default": "Project Title"
+      },
+      {
+        "id": "project_description",
+        "name": "project_description",
+        "label": "Short Description",
+        "required": false,
+        "locked": false,
+        "type": "richtext",
+        "default": "<p>Project description goes here.</p>"
+      },
+      {
+        "id": "technologies",
+        "name": "technologies",
+        "label": "Technologies (comma separated)",
+        "required": false,
+        "locked": false,
+        "type": "text",
+        "default": "HTML, CSS, JavaScript"
+      },
+      {
+        "id": "project_url",
+        "name": "project_url",
+        "label": "Project Link",
+        "required": false,
+        "locked": false,
+        "type": "text",
+        "default": ""
+      }
+    ],
+    "default": [
+      {
+        "project_title": "Aflami App",
+        "project_description": "<p>Movie & TV show discovery Android app.</p>",
+        "technologies": "Android, Kotlin, MVVM",
+        "project_url": "https://github.com/saraashraf11"
+      },
+      {
+        "project_title": "The Cute Tudee App",
+        "project_description": "<p>Task management app using Room, Navigation, Koin, and Clean Architecture.</p>",
+        "technologies": "Android, Kotlin, Room, Koin",
+        "project_url": "https://github.com/saraashraf11"
+      },
+      {
+        "project_title": "Taste Finder App",
+        "project_description": "<p>Restaurant discovery app for Fayoum residents.</p>",
+        "technologies": "Android, Kotlin, Maps",
+        "project_url": "https://github.com/saraashraf11"
+      },
+      {
+        "project_title": "Anime Quotes App",
+        "project_description": "<p>Java Android app with authentication and navigation drawer.</p>",
+        "technologies": "Android, Java, Firebase",
+        "project_url": "https://github.com/saraashraf11"
+      },
+      {
+        "project_title": "Emojis App",
+        "project_description": "<p>Beginner-friendly Java Android app showcasing core concepts.</p>",
+        "technologies": "Android, Java",
+        "project_url": "https://github.com/saraashraf11"
+      }
+    ]
+  }
+]

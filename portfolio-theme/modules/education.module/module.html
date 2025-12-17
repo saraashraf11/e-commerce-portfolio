@@ -1,0 +1,25 @@
+<div class="project-cards-section" id="education">
+  <div class="projects-container">
+    {% if module.projects_title %}
+      <h2 class="projects-title">{{ module.projects_title }}</h2>
+    {% endif %}
+    
+    <div class="projects-grid">
+      {% for item in module.project_group %}
+        <div class="project-card">
+          <div class="project-content">
+            {% if item.project_title %}
+              <h3 class="project-title">{{ item.project_title }}</h3>
+            {% endif %}
+            
+            {% if item.project_description %}
+              <div class="project-description">
+                {{ item.project_description }}
+              </div>
+            {% endif %}
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
